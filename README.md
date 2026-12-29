@@ -1,8 +1,12 @@
 # Free-JiangYun
 
-I build tools for people who read and listen in two languages. I keep the original within reach so readers can check what changed.
+I build FuHuo, a set of tools for filtering email, following speech and reading in two languages.
 
-## Two projects, one railway example
+## One journey, three tools
+
+**[Try the bilingual demos](https://free-jiangyun.github.io/fuhuo-mail/)** · [中文体验](https://free-jiangyun.github.io/fuhuo-mail/?lang=zh) · [Website](https://fuhuo.de/)
+
+I turned a boarding announcement from Grok chat into a test for [FuHuo Mail](https://github.com/Free-JiangYun/fuhuo-mail), then added three similar emails. [Change the filter](https://free-jiangyun.github.io/fuhuo-mail/#mail) to see why each message gets through or stays out. The browser and Python matchers agreed on all 1,536 checks.
 
 | [FuHuo Live Captions](https://github.com/Free-JiangYun/fuhuo-live-captions) | [FuHuo Translate](https://github.com/Free-JiangYun/fuhuo-translate) |
 | --- | --- |
@@ -14,4 +18,4 @@ I build tools for people who read and listen in two languages. I keep the origin
 
 I use Grok to propose examples, then compare its predictions with the software’s output. In the page test, Grok grouped 77 characters under a 70-character limit. That mistake became a useful boundary test.
 
-Both repositories include a 20-second video, an offline replay and a small checker you can run against recorded results. The examples use synthetic text so you can try them without an account, a microphone or an API key.
+The caption and translation repositories each include a 20-second video, an offline replay and a small checker you can run against recorded results. The examples use synthetic text so you can try them without an account, a microphone or an API key.
